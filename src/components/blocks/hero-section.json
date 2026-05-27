@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_blocks_hero_sections",
+  "info": {
+    "displayName": "Hero Section"
+  },
+  "options": {},
+  "attributes": {
+    "bgImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "videos"
+      ]
+    },
+    "heading": {
+      "type": "string"
+    },
+    "subHeading": {
+      "type": "string"
+    },
+    "callToAction": {
+      "type": "component",
+      "component": "elements.actions",
+      "repeatable": false
+    },
+    "specializations": {
+      "type": "component",
+      "component": "elements.collection",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

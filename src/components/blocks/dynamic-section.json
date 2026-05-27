@@ -1,0 +1,52 @@
+{
+  "collectionName": "components_blocks_dynamic_sections",
+  "info": {
+    "displayName": "Dynamic Section"
+  },
+  "options": {},
+  "attributes": {
+    "bgImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ]
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "imagePosition": {
+      "type": "enumeration",
+      "enum": [
+        "left",
+        "right"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "socials": {
+      "type": "component",
+      "component": "elements.link",
+      "repeatable": true
+    },
+    "callToAction": {
+      "type": "component",
+      "component": "elements.actions",
+      "repeatable": false
+    },
+    "lottieFile": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}
